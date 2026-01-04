@@ -1,0 +1,44 @@
+body {
+  background-color: #f0fff0; /* Светло-зеленый фон */
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: #5d4037;
+  text-align: center;
+font-family: "Georgia", serif; /* Заголовок может быть с красивыми засечками */
+  font-size: 45px;               /* Сделаем его чуть больше */
+  letter-spacing: 2px;           /* Добавим немного воздуха между буквами */
+}
+
+p {
+  color: #2e7d32;
+  text-align: center;
+}
+
+img {
+  width: 200px;        /* Ограничим ширину, чтобы она не была огромной */
+  display: block;      /* Делаем картинку "блоком", чтобы она могла занять центр */
+  margin: 0 auto;      /* Магическая команда, которая выравнивает блоки по центру */
+  border-radius: 15px; /* Немного закруглим углы, чтобы выглядело по-доброму */
+}
+.button-container {
+  text-align: center; /* Выравнивает содержимое (кнопку) по центру */
+  margin-top: 30px;   /* Добавит свободного места между текстом и кнопкой */
+}
+.main-button {
+  background-color: #ff9800; /* Яркий оранжевый цвет */
+  color: white;              /* Белый цвет текста */
+  padding: 15px 30px;        /* Отступы внутри: кнопка станет "пухлой" */
+  text-decoration: none;     /* Убираем подчеркивание ссылки */
+  border-radius: 25px;       /* Сильно закругляем углы */
+  display: inline-block;     /* Позволяет правильно настроить размеры */
+  margin-top: 20px;          /* Отступ сверху, чтобы не липла к тексту */
+  font-weight: bold;         /* Жирный шрифт */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Легкая тень для объема */
+}
+.main-button:hover {
+  background-color: #e68a00; /* Цвет станет чуть темнее при наведении */
+  transform: scale(1.05);     /* Кнопка слегка увеличится */
+  transition: 0.3s;           /* Плавный переход эффекта */
+}
